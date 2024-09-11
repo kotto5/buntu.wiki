@@ -1,1 +1,1 @@
-Welcome to the buntu wiki!
+https://scrapbox.io/kakiba/
